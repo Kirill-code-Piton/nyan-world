@@ -1,0 +1,827 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080611">
+
+    <title>NYAN.MP3 — Digital Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="noise"></div>
+    <div class="cursor-glow"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">NYAN<span>.MP3</span></div>
+        <div class="loader-line">
+            <div class="loader-progress"></div>
+        </div>
+        <p>ENTERING DIGITAL UNIVERSE...</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+
+        <a href="#home" class="logo">
+            NYAN<span>.MP3</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="#history">История</a>
+            <a href="#discography">Дискография</a>
+            <a href="#visuals">Галерея</a>
+            <a href="#facts">Факты</a>
+            <a href="#quotes">Цитаты</a>
+            <a href="#chronology">Хронология</a>
+            <a href="#links">Соцсети</a>
+        </nav>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            DIGITAL WORLD
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-grid"></div>
+            <div class="hero-orb orb-one"></div>
+            <div class="hero-orb orb-two"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-overline reveal">
+                    <span class="overline-line"></span>
+                    WELCOME TO THE UNIVERSE
+                    <span class="overline-line"></span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="hero-title-small">THE WORLD OF</span>
+                    <span class="glitch" data-text="NYAN">NYAN</span>
+                    <span class="hero-title-bottom">.MP3</span>
+                </h1>
+
+                <p class="hero-description reveal">
+                    Не просто музыка.
+                    <span>Целая цифровая вселенная.</span>
+                </p>
+
+                <div class="hero-actions reveal">
+                    <a href="#about" class="button button-primary">
+                        ИССЛЕДОВАТЬ МИР
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#discography" class="button button-ghost">
+                        ДИСКОГРАФИЯ
+                    </a>
+                </div>
+
+                <div class="hero-coordinates reveal">
+                    <span>LAT: UNKNOWN</span>
+                    <span>DIMENSION: NYAN</span>
+                    <span>STATUS: ONLINE</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-art reveal" aria-label="Интерактивная планета NYAN.MP3">
+
+                <div class="art-ring ring-one"></div>
+                <div class="art-ring ring-two"></div>
+                <div class="art-ring ring-three"></div>
+
+                <div class="art-image">
+                    <img src="images/nyan.png" alt="NYAN.MP3"
+                         onerror="this.src='images/photo2.png'">
+                </div>
+
+                <div class="floating-tag tag-top">
+                    <span class="tag-dot"></span>
+                    VIRTUAL CAT
+                </div>
+
+                <div class="floating-tag tag-bottom">
+                    <span>✦</span>
+                    DIGITAL CHARACTER
+                </div>
+
+                <div class="orbit-dot orbit-dot-one"></div>
+                <div class="orbit-dot orbit-dot-two"></div>
+                <div class="orbit-dot orbit-dot-three"></div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+                <span>01 / 06</span>
+            </div>
+
+        </section>
+
+
+        <!-- MARQUEE -->
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>NYAN.MP3</span><i>✦</i>
+                <span>DIGITAL UNIVERSE</span><i>✦</i>
+                <span>VIRTUAL CAT</span><i>✦</i>
+                <span>NYAN.MP3</span><i>✦</i>
+                <span>DIGITAL UNIVERSE</span><i>✦</i>
+                <span>VIRTUAL CAT</span><i>✦</i>
+            </div>
+        </div>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-top reveal">
+                <span class="section-number">01 / ABOUT</span>
+                <span class="section-caption">GET TO KNOW THE PROJECT</span>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-heading reveal">
+                    <span class="eyebrow">WHO IS NYAN?</span>
+
+                    <h2>
+                        ЗНАКОМЬСЯ.<br>
+                        ЭТО <span>NYAN.MP3</span>
+                    </h2>
+
+                    <div class="heading-decoration"></div>
+                </div>
+
+                <div class="about-description reveal">
+
+                    <p class="large-text">
+                        «Я виртуальный котёнок nyan.mp3»
+                    </p>
+
+                    <p>
+                        Именно так NYAN.MP3 представляет себя
+                        в описании своего официального YouTube-канала.
+                    </p>
+
+                    <p>
+                        NYAN.MP3 — музыкальный проект,
+                        построенный вокруг образа виртуального котёнка.
+                        Его цифровой образ, музыкальные релизы
+                        и визуальные материалы формируют
+                        собственный узнаваемый мир.
+                    </p>
+
+                    <a class="text-link"
+                       href="https://www.youtube.com/@nyan.mp3"
+                       target="_blank" rel="noopener noreferrer">
+                        ОФИЦИАЛЬНЫЙ YOUTUBE
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="about-facts">
+
+                <div class="fact reveal">
+                    <span class="fact-number">01</span>
+                    <h3>ВИРТУАЛЬНЫЙ ОБРАЗ</h3>
+                    <p>Центральная часть проекта — образ виртуального котёнка.</p>
+                </div>
+
+                <div class="fact reveal">
+                    <span class="fact-number">02</span>
+                    <h3>МУЗЫКА</h3>
+                    <p>Синглы, альбомы и отдельные музыкальные релизы.</p>
+                </div>
+
+                <div class="fact reveal">
+                    <span class="fact-number">03</span>
+                    <h3>ВИЗУАЛЬНЫЙ МИР</h3>
+                    <p>Обложки, арты и цифровые материалы проекта.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PROJECT HISTORY -->
+        <section class="section history-section" id="history">
+
+            <div class="section-top reveal">
+                <span class="section-number">02 / PROJECT HISTORY</span>
+                <span class="section-caption">THE STORY BEHIND THE PROJECT</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">A DIGITAL MUSIC PROJECT</span>
+                <h2>ИСТОРИЯ <span>NYAN.MP3</span></h2>
+                <p>Краткий рассказ о проекте и его развитии — без неподтверждённых биографических подробностей.</p>
+            </div>
+
+            <div class="history-layout">
+                <article class="history-panel reveal">
+                    <span class="history-index">01 — ОБРАЗ</span>
+                    <h3>Виртуальный котёнок</h3>
+                    <p>
+                        В описании официального YouTube-канала NYAN.MP3
+                        использует фразу «Я виртуальный котёнок nyan.mp3».
+                        Этот образ стал заметной частью представления проекта.
+                    </p>
+                </article>
+
+                <article class="history-panel reveal">
+                    <span class="history-index">02 — МУЗЫКА</span>
+                    <h3>Развитие каталога</h3>
+                    <p>
+                        В каталоге проекта представлены отдельные синглы
+                        разных лет и альбом nyan.pop. По доступным релизам
+                        можно проследить, как постепенно расширялась музыкальная коллекция.
+                    </p>
+                </article>
+
+                <article class="history-panel reveal">
+                    <span class="history-index">03 — СЕГОДНЯ</span>
+                    <h3>Цифровая вселенная</h3>
+                    <p>
+                        Музыка, обложки, изображения и страницы на цифровых
+                        площадках вместе формируют визуальное и музыкальное
+                        пространство NYAN.MP3.
+                    </p>
+                </article>
+            </div>
+
+            <p class="source-note reveal">
+                Источники для проверки: <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer">официальный YouTube-канал</a>
+                и <a href="https://music.apple.com/us/album/nyan-pop/1853932889" target="_blank" rel="noopener noreferrer">страница альбома nyan.pop в Apple Music</a>.
+                Подробная личная биография исполнителя здесь не приводится, поскольку её нельзя подтвердить этими источниками.
+            </p>
+
+        </section>
+
+        <!-- CHRONOLOGY -->
+        <section class="section story-section" id="chronology">
+
+            <div class="section-top reveal">
+                <span class="section-number">03 / CHRONOLOGY</span>
+                <span class="section-caption">THE RELEASE JOURNEY</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">IMPORTANT MOMENTS</span>
+                <h2>ХРОНОЛОГИЯ <span>ПРОЕКТА</span></h2>
+                <p>Известные релизы и события, расположенные по годам.</p>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-line"></div>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-label">THE BEGINNING</span>
+                        <h3>Cat Eyes</h3>
+                        <p>
+                            Один из первых известных релизов
+                            NYAN.MP3. Сингл датируется октябрём 2022 года.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-label">NEW RELEASES</span>
+                        <h3>Новые композиции</h3>
+                        <p>
+                            В каталоге появляются «Ерунда»,
+                            «Мёрзнут коты», «Кот без хвоста»,
+                            «В телеграм» и другие композиции.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-label">MORE MUSIC</span>
+                        <h3>Новые синглы</h3>
+                        <p>
+                            Среди релизов этого периода —
+                            «У батарей», «Ты такой котёнок»,
+                            «Хватит мне звонить» и «Пустые слова».
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-label">ALBUM ERA</span>
+                        <h3>nyan.pop</h3>
+                        <p>
+                            21 ноября выходит альбом nyan.pop,
+                            включающий восемь композиций.
+                            В том же году выходят «Takoyaki»
+                            и «Я не интроверт».
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-label">NEW CHAPTER</span>
+                        <h3>Новые главы</h3>
+                        <p>
+                            Среди релизов — «Этою весной»,
+                            «рисунки», «У батарей (Remake)»
+                            и другие композиции.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DISCOGRAPHY -->
+        <section class="section discography-section" id="discography">
+
+            <div class="section-top reveal">
+                <span class="section-number">04 / DISCOGRAPHY</span>
+                <span class="section-caption">MUSIC CATALOG</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">THE MUSIC</span>
+                <h2>МИР <span>РЕЛИЗОВ</span></h2>
+                <p>
+                    Некоторые известные релизы NYAN.MP3.
+                    Открой оригинальные страницы, чтобы узнать больше.
+                </p>
+            </div>
+
+            <div class="release-feature reveal">
+
+                <div class="release-cover">
+                    <img src="images/cover3.png" alt="nyan.pop">
+                    <div class="cover-overlay"></div>
+                    <span class="cover-stamp">FEATURED RELEASE</span>
+                </div>
+
+                <div class="release-info">
+                    <span class="eyebrow">ALBUM · 2025</span>
+                    <h3>nyan.pop</h3>
+                    <p>
+                        Альбом NYAN.MP3, выпущенный
+                        21 ноября 2025 года. В релиз вошли
+                        восемь композиций.
+                    </p>
+
+                    <div class="release-meta">
+                        <span>8 TRACKS</span>
+                        <span>2025</span>
+                        <span>KOALA MUSIC</span>
+                    </div>
+
+                    <a href="https://music.apple.com/us/album/nyan-pop/1853932889"
+                       class="button button-primary"
+                       target="_blank" rel="noopener noreferrer">
+                        СТРАНИЦА АЛЬБОМА ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="release-grid">
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover1.png" alt="рисунки">
+                        <span class="release-year">2026</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>рисунки</h3>
+                    </div>
+                </article>
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover2.png" alt="Этою весной">
+                        <span class="release-year">2026</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>Этою весной</h3>
+                    </div>
+                </article>
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover4.png" alt="Takoyaki">
+                        <span class="release-year">2025</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>Takoyaki</h3>
+                    </div>
+                </article>
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover1.png" alt="У батарей">
+                        <span class="release-year">2024</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>У батарей</h3>
+                    </div>
+                </article>
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover2.png" alt="Хватит мне звонить">
+                        <span class="release-year">2024</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>Хватит мне звонить</h3>
+                    </div>
+                </article>
+
+                <article class="release-card reveal">
+                    <div class="release-image">
+                        <img src="images/cover4.png" alt="Кот без хвоста">
+                        <span class="release-year">2023</span>
+                    </div>
+                    <div class="release-card-info">
+                        <span>SINGLE</span>
+                        <h3>Кот без хвоста</h3>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="catalog-note">
+                <span>✦</span>
+                Это избранные релизы, а не полный каталог.
+                Список можно расширять.
+            </div>
+
+        </section>
+
+
+        <!-- VISUAL WORLD -->
+        <section class="section visual-section" id="visuals">
+
+            <div class="section-top reveal">
+                <span class="section-number">05 / GALLERY</span>
+                <span class="section-caption">THE VISUAL IDENTITY</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">BEYOND THE MUSIC</span>
+                <h2>ВИЗУАЛЬНАЯ <span>ВСЕЛЕННАЯ</span></h2>
+                <p>
+                    Обложки, изображения и визуальные материалы.
+                </p>
+            </div>
+
+            <div class="visual-grid">
+
+                <div class="visual-item visual-tall reveal">
+                    <img src="images/photo2.png" alt="NYAN.MP3">
+                    <span>01 — DIGITAL FORM</span>
+                </div>
+
+                <div class="visual-item reveal">
+                    <img src="images/photo3.png" alt="NYAN.MP3">
+                    <span>02 — VISUAL ART</span>
+                </div>
+
+                <div class="visual-item reveal">
+                    <img src="images/photo4.png" alt="NYAN.MP3">
+                    <span>03 — THE UNIVERSE</span>
+                </div>
+
+            </div>
+
+
+            <div class="nyan-art-gallery">
+                <div class="nyan-art-heading reveal">
+                    <span class="eyebrow">COLLECTED VISUALS / 09 FILES</span>
+                    <h3>АРТЫ <span>NYAN.MP3</span></h3>
+                    <p>Девять визуальных работ из коллекции. Нажми на изображение, чтобы рассмотреть его крупнее.</p>
+                </div>
+                <div class="nyan-art-grid">
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-01.png"><img src="images/nyan-art-01.png" alt="NYAN.MP3 — белый котёнок на бумажном самолёте среди облаков" loading="lazy"><span><b>01</b> CLOUD FLIGHT</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-02.png"><img src="images/nyan-art-02.png" alt="NYAN.MP3 — котёнок среди весенних цветов" loading="lazy"><span><b>02</b> SPRING MEMORY</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-03.webp"><img src="images/nyan-art-03.webp" alt="NYAN.MP3 — неоновый котёнок в фиолетовом пространстве" loading="lazy"><span><b>03</b> NEON CAT</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-04.png"><img src="images/nyan-art-04.png" alt="NYAN.MP3 — зимняя сцена с котёнком" loading="lazy"><span><b>04</b> WINTER SCENE</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-05.png"><img src="images/nyan-art-05.png" alt="NYAN.MP3 — стеклянная фигурка котёнка и упаковка" loading="lazy"><span><b>05</b> GLASS OBJECT</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-06.png"><img src="images/nyan-art-06.png" alt="NYAN.MP3 — белый котёнок в голубом цифровом пространстве" loading="lazy"><span><b>06</b> DIGITAL FRIEND</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-07.png"><img src="images/nyan-art-07.png" alt="NYAN.MP3 — радужный хромированный котёнок" loading="lazy"><span><b>07</b> CHROME UNIVERSE</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-08.png"><img src="images/nyan-art-08.png" alt="NYAN.MP3 — белый котёнок с голубым символом рядом с ретро-телефоном" loading="lazy"><span><b>08</b> CALL ME NYAN</span></button>
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-09.png"><img src="images/nyan-art-09.png" alt="NYAN.MP3 — скетчи персонажа и концепт-арты" loading="lazy"><span><b>09</b> SKETCHBOOK</span></button>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- INTERESTING FACTS -->
+        <section class="section facts-section" id="facts">
+
+            <div class="section-top reveal">
+                <span class="section-number">06 / INTERESTING FACTS</span>
+                <span class="section-caption">SMALL DETAILS, BIG UNIVERSE</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">DID YOU KNOW?</span>
+                <h2>ИНТЕРЕСНЫЕ <span>ФАКТЫ</span></h2>
+                <p>Несколько деталей, которые можно проверить по страницам проекта и его релизам.</p>
+            </div>
+
+            <div class="facts-grid">
+                <article class="fact-card reveal">
+                    <span class="fact-card-number">01</span>
+                    <span class="fact-card-icon">✦</span>
+                    <h3>Образ котёнка</h3>
+                    <p>В описании официального YouTube-канала проект прямо называет себя виртуальным котёнком.</p>
+                    <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer">Проверить источник ↗</a>
+                </article>
+
+                <article class="fact-card reveal">
+                    <span class="fact-card-number">02</span>
+                    <span class="fact-card-icon">♫</span>
+                    <h3>Альбом из восьми треков</h3>
+                    <p>В альбом nyan.pop, выпущенный в ноябре 2025 года, вошли восемь композиций.</p>
+                    <a href="https://music.apple.com/us/album/nyan-pop/1853932889" target="_blank" rel="noopener noreferrer">Страница альбома ↗</a>
+                </article>
+
+                <article class="fact-card reveal">
+                    <span class="fact-card-number">03</span>
+                    <span class="fact-card-icon">⌁</span>
+                    <h3>Разные форматы</h3>
+                    <p>В музыкальном каталоге можно найти как отдельные синглы, так и полноформатный альбом.</p>
+                    <a href="#discography">Смотреть дискографию ↗</a>
+                </article>
+
+                <article class="fact-card reveal">
+                    <span class="fact-card-number">04</span>
+                    <span class="fact-card-icon">◎</span>
+                    <h3>Музыка и визуал</h3>
+                    <p>У проекта есть собственные обложки и визуальные материалы, которые дополняют музыкальные релизы.</p>
+                    <a href="#visuals">Открыть галерею ↗</a>
+                </article>
+            </div>
+
+        </section>
+
+
+        <!-- QUOTES -->
+        <section class="section quotes-section" id="quotes">
+
+            <div class="section-top reveal">
+                <span class="section-number">07 / QUOTES</span>
+                <span class="section-caption">WORDS FROM THE PROJECT</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">A CONFIRMED LINE</span>
+                <h2>ЦИТАТЫ <span>NYAN.MP3</span></h2>
+                <p>Здесь публикуются только фразы, для которых можно указать источник.</p>
+            </div>
+
+            <figure class="quote-card reveal">
+                <span class="quote-mark">“</span>
+                <blockquote>«Я виртуальный котёнок nyan.mp3»</blockquote>
+                <figcaption>
+                    <span>Описание официального YouTube-канала</span>
+                    <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer">Открыть источник ↗</a>
+                </figcaption>
+            </figure>
+
+            <p class="quote-disclaimer reveal">
+                Другие высказывания пока не добавлены: мы не будем приписывать исполнителю
+                фразы без подтверждённой публикации или записи.
+            </p>
+
+        </section>
+
+
+        <!-- SECRET PORTAL -->
+        <section class="section portal-section" id="portal">
+            <div class="section-top reveal">
+                <span class="section-number">09 / UNKNOWN DIMENSION</span>
+                <span class="section-caption">A GATEWAY TO THE UNEXPECTED</span>
+            </div>
+            <div class="portal-panel reveal">
+                <div class="portal-copy">
+                    <span class="eyebrow">ANOMALY DETECTED</span>
+                    <h2>ОТКРОЙ <span>ПОРТАЛ</span></h2>
+                    <p>За этой точкой начинается другая часть цифровой вселенной. Перейди к архиву или исследуй хронологию проекта.</p>
+                    <div class="portal-actions">
+                        <button class="button button-primary" id="portal-open-archive" type="button">ОТКРЫТЬ АРХИВ <span>↗</span></button>
+                        <a class="button button-ghost" href="#chronology">К ХРОНОЛОГИИ</a>
+                    </div>
+                </div>
+                <button class="portal-visual" id="portal-activate" type="button" aria-label="Активировать портал">
+                    <span class="portal-ring portal-ring-a"></span>
+                    <span class="portal-ring portal-ring-b"></span>
+                    <span class="portal-ring portal-ring-c"></span>
+                    <span class="portal-core">NYAN<br><small>GATEWAY</small></span>
+                    <span class="portal-spark portal-spark-a"></span>
+                    <span class="portal-spark portal-spark-b"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- OFFICIAL LINKS -->
+        <section class="section links-section" id="links">
+
+            <div class="section-top reveal">
+                <span class="section-number">08 / CONNECT</span>
+                <span class="section-caption">FIND THE ORIGINAL PROJECT</span>
+            </div>
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">STAY CONNECTED</span>
+                <h2>НАЙДИ <span>NYAN.MP3</span></h2>
+                <p>
+                    Официальные площадки и страницы проекта.
+                </p>
+            </div>
+
+            <div class="links-grid">
+
+                <a href="https://www.youtube.com/@nyan.mp3"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-card reveal">
+                    <span class="social-icon">▶</span>
+                    <span class="social-name">YOUTUBE</span>
+                    <span class="social-description">Официальный канал</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://t.me/nyanmp3"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-card reveal">
+                    <span class="social-icon">✈</span>
+                    <span class="social-name">TELEGRAM</span>
+                    <span class="social-description">nyan.txt</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://music.apple.com/us/album/nyan-pop/1853932889"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-card reveal">
+                    <span class="social-icon">♫</span>
+                    <span class="social-name">APPLE MUSIC</span>
+                    <span class="social-description">Альбом nyan.pop</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+            <a href="#home" class="footer-logo">
+                NYAN<span>.MP3</span>
+            </a>
+
+            <span class="footer-status">
+                <span class="status-dot"></span>
+                END OF TRANSMISSION
+            </span>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Неофициальный фан-сайт NYAN.MP3.</p>
+            <p>Не связан с исполнителем напрямую.</p>
+            <span>© 2026 FAN PROJECT</span>
+        </div>
+
+    </footer>
+
+
+
+    <!-- HIDDEN SECRET TERMINAL -->
+    <section class="secret-overlay terminal-overlay" id="secret-terminal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="terminal-title">
+        <div class="secret-window terminal-window">
+            <div class="secret-window-bar">
+                <div class="terminal-lights"><i></i><i></i><i></i></div>
+                <span id="terminal-title">NYAN SYSTEM / ROOT ACCESS</span>
+                <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
+            </div>
+            <div class="terminal-content">
+                <div class="terminal-brand">NYAN<span>.MP3</span> <small>ARCHIVE TERMINAL v1.0</small></div>
+                <div class="terminal-output" id="terminal-output" aria-live="polite">
+                    <p class="terminal-muted">Соединение установлено...</p>
+                    <p>Добро пожаловать в скрытый терминал NYAN.MP3.</p>
+                    <p>Введи <b>help</b>, чтобы увидеть список доступных команд.</p>
+                </div>
+                <form class="terminal-form" id="terminal-form">
+                    <label for="terminal-input">visitor@nyan:~$</label>
+                    <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="введи команду..." aria-label="Команда терминала">
+                    <button type="submit" aria-label="Выполнить команду">↵</button>
+                </form>
+                <p class="terminal-hint">Подсказка: help · archive · portal · history · clear · exit</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIGITAL ARCHIVE -->
+    <section class="secret-overlay archive-overlay" id="digital-archive" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="archive-title">
+        <div class="secret-window archive-window">
+            <div class="secret-window-bar">
+                <div class="terminal-lights"><i></i><i></i><i></i></div>
+                <span>NYAN DATABASE / RECOVERED FILES</span>
+                <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
+            </div>
+            <div class="archive-content">
+                <span class="eyebrow">CLASSIFIED COLLECTION</span>
+                <h2 id="archive-title">ЦИФРОВОЙ <span>АРХИВ</span></h2>
+                <p class="archive-intro">Собранные визуальные материалы NYAN.MP3. Нажми на карточку, чтобы открыть изображение.</p>
+                <div class="archive-grid">
+                    <button class="archive-item" type="button" data-archive-image="images/cover1.png"><img src="images/cover1.png" alt="Архивная обложка 01"><span>FILE_001 / COVER</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/cover2.png"><img src="images/cover2.png" alt="Архивная обложка 02"><span>FILE_002 / COVER</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/cover3.png"><img src="images/cover3.png" alt="Архивная обложка 03"><span>FILE_003 / COVER</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/cover4.png"><img src="images/cover4.png" alt="Архивная обложка 04"><span>FILE_004 / COVER</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/photo2.png"><img src="images/photo2.png" alt="Архивное изображение 05"><span>FILE_005 / VISUAL</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/photo3.png"><img src="images/photo3.png" alt="Архивное изображение 06"><span>FILE_006 / VISUAL</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/photo4.png"><img src="images/photo4.png" alt="Архивное изображение 07"><span>FILE_007 / VISUAL</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan.png"><img src="images/nyan.png" alt="Главный образ NYAN.MP3"><span>FILE_008 / AVATAR</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-01.png"><img src="images/nyan-art-01.png" alt="Облака и бумажный самолёт"><span>FILE_009 / CLOUD FLIGHT</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-02.png"><img src="images/nyan-art-02.png" alt="Весенний арт"><span>FILE_010 / SPRING MEMORY</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-03.webp"><img src="images/nyan-art-03.webp" alt="Неоновый арт"><span>FILE_011 / NEON CAT</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-04.png"><img src="images/nyan-art-04.png" alt="Зимний арт"><span>FILE_012 / WINTER SCENE</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-05.png"><img src="images/nyan-art-05.png" alt="Стеклянный арт"><span>FILE_013 / GLASS OBJECT</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-06.png"><img src="images/nyan-art-06.png" alt="Цифровой арт"><span>FILE_014 / DIGITAL FRIEND</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-07.png"><img src="images/nyan-art-07.png" alt="Хромированный арт"><span>FILE_015 / CHROME UNIVERSE</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-08.png"><img src="images/nyan-art-08.png" alt="Котёнок и ретро-телефон"><span>FILE_016 / CALL ME NYAN</span></button>
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-09.png"><img src="images/nyan-art-09.png" alt="Наброски и концепт-арты"><span>FILE_017 / SKETCHBOOK</span></button>
+                </div>
+                <p class="archive-footnote">В архив добавлены девять новых работ. Для их отображения сохрани папку images рядом с index.html.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMAGE VIEWER -->
+    <div class="archive-lightbox" id="archive-lightbox" aria-hidden="true">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть изображение">×</button>
+        <img id="lightbox-image" src="" alt="Увеличенное изображение из цифрового архива">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
