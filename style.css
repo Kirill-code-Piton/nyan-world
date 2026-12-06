@@ -5085,3 +5085,121 @@ body.secret-open .back-to-top {
         height: 36px;
     }
 }
+
+
+/* =========================================================
+   MOBILE OPTIMIZATION — PHONES & TOUCH DEVICES
+========================================================= */
+
+button,
+a,
+[role="button"] {
+    touch-action: manipulation;
+}
+
+@media (hover: none) {
+    .cursor-glow {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .noise {
+        display: none;
+    }
+    .hero-orb {
+        filter: blur(55px);
+        opacity: .75;
+    }
+    .station-radar {
+        width: 320px;
+        height: 320px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header-right {
+        margin-left: auto;
+        margin-right: 10px;
+    }
+    .menu-toggle {
+        order: 3;
+        min-width: 44px;
+        min-height: 44px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .hero {
+        min-height: 100svh;
+        padding: 104px 6% 76px;
+        gap: 32px;
+    }
+    .hero-art {
+        width: min(68vw, 270px);
+    }
+    .hero-actions {
+        justify-content: center;
+    }
+    .hero-coordinates {
+        justify-content: center;
+    }
+    .section {
+        padding: 76px 6%;
+    }
+    .signal-fragment {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+    .secret-window,
+    .nyan-id-window,
+    .release-window,
+    .archive-window {
+        max-height: 88dvh;
+        border-radius: 14px;
+    }
+    .nyan-id-content,
+    .archive-content {
+        padding: 18px 16px;
+    }
+    .secret-close {
+        min-width: 38px;
+        min-height: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding-bottom: 84px;
+    }
+    .synth-radio {
+        max-width: calc(100vw - 74px);
+    }
+    .radio-meta strong {
+        font-size: 8px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 115px;
+    }
+    .secret-toast,
+    .achievement-toast {
+        bottom: 72px;
+        right: 12px;
+        max-width: calc(100vw - 24px);
+    }
+    .archive-grid {
+        gap: 10px;
+    }
+    .lightbox-close {
+        top: 12px;
+        right: 12px;
+    }
+    .lightbox-scan-btn {
+        top: 12px;
+        left: 12px;
+        min-height: 40px;
+    }
+}

@@ -146,7 +146,7 @@ if (canvas) {
     let particleWidth = window.innerWidth;
     let particleHeight = window.innerHeight;
 
-    const particleCount = window.innerWidth < 700 ? 35 : 75;
+    const particleCount = window.innerWidth < 700 ? 24 : 75;
 
     let particles = [];
     let warpMultiplier = 1;
@@ -285,8 +285,10 @@ if (canvas) {
             const twinkle = 0.72 + Math.sin(this.phase * 2) * 0.28;
             ctx.fillStyle = `rgba(${this.color}, ${this.alpha * twinkle})`;
 
-            ctx.shadowBlur = 12;
-            ctx.shadowColor = `rgba(${this.color}, 0.8)`;
+            if (particleWidth >= 700) {
+                ctx.shadowBlur = 12;
+                ctx.shadowColor = `rgba(${this.color}, 0.8)`;
+            }
 
             ctx.fill();
 
