@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -16,6 +15,8 @@
 </head>
 
 <body>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
     <div class="noise"></div>
     <div class="cursor-glow"></div>
@@ -37,34 +38,42 @@
             NYAN<span>.MP3</span>
         </a>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
             <span></span>
             <span></span>
         </button>
 
         <nav class="navigation" id="navigation">
             <a href="#history">История</a>
+            <a href="#chronology">Хронология</a>
             <a href="#discography">Дискография</a>
             <a href="#visuals">Галерея</a>
             <a href="#facts">Факты</a>
             <a href="#quotes">Цитаты</a>
-            <a href="#chronology">Хронология</a>
+            <a href="#space-station">Станция</a>
             <a href="#links">Соцсети</a>
         </nav>
 
-        <div class="header-status">
-            <span class="status-dot"></span>
-            DIGITAL WORLD
+        <div class="header-right">
+            <button type="button" class="audio-toggle" id="audio-toggle" aria-pressed="false" aria-label="Включить или выключить звуковые эффекты">
+                <span class="audio-dot"></span>
+                <span class="audio-label">AUDIO: OFF</span>
+            </button>
+
+            <div class="header-status">
+                <span class="status-dot"></span>
+                DIGITAL WORLD
+            </div>
         </div>
 
     </header>
-
 
     <!-- HERO -->
     <main>
 
         <section class="hero" id="home">
 
+            <div class="hero-aurora" aria-hidden="true"></div>
             <div class="hero-grid"></div>
             <div class="hero-orb orb-one"></div>
             <div class="hero-orb orb-two"></div>
@@ -107,7 +116,6 @@
 
             </div>
 
-
             <div class="hero-art reveal" aria-label="Интерактивная планета NYAN.MP3">
 
                 <div class="art-ring ring-one"></div>
@@ -138,11 +146,10 @@
             <div class="hero-bottom">
                 <span>SCROLL TO EXPLORE</span>
                 <div class="scroll-line"></div>
-                <span>01 / 06</span>
+                <span>01 / 10</span>
             </div>
 
         </section>
-
 
         <!-- MARQUEE -->
         <div class="marquee">
@@ -155,7 +162,6 @@
                 <span>VIRTUAL CAT</span><i>✦</i>
             </div>
         </div>
-
 
         <!-- ABOUT -->
         <section class="section about-section" id="about">
@@ -232,8 +238,6 @@
 
         </section>
 
-
-
         <!-- PROJECT HISTORY -->
         <section class="section history-section" id="history">
 
@@ -249,6 +253,7 @@
             </div>
 
             <div class="history-layout">
+
                 <article class="history-panel reveal">
                     <span class="history-index">01 — ОБРАЗ</span>
                     <h3>Виртуальный котёнок</h3>
@@ -278,12 +283,16 @@
                         пространство NYAN.MP3.
                     </p>
                 </article>
+
             </div>
 
             <p class="source-note reveal">
-                Источники для проверки: <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer">официальный YouTube-канал</a>
-                и <a href="https://music.apple.com/us/album/nyan-pop/1853932889" target="_blank" rel="noopener noreferrer">страница альбома nyan.pop в Apple Music</a>.
-                Подробная личная биография исполнителя здесь не приводится, поскольку её нельзя подтвердить этими источниками.
+                Источники для проверки:
+                <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer">официальный YouTube-канал</a>
+                и
+                <a href="https://music.apple.com/us/album/nyan-pop/1853932889" target="_blank" rel="noopener noreferrer">страница альбома nyan.pop в Apple Music</a>.
+                Подробная личная биография исполнителя здесь не приводится,
+                поскольку её нельзя подтвердить этими источниками. <button type="button" class="signal-fragment" data-signal-id="sig-01" title="Скрытый сигнал" aria-label="Собрать фрагмент сигнала 1">✦</button>
             </p>
 
         </section>
@@ -299,12 +308,12 @@
             <div class="section-heading reveal">
                 <span class="eyebrow">IMPORTANT MOMENTS</span>
                 <h2>ХРОНОЛОГИЯ <span>ПРОЕКТА</span></h2>
-                <p>Известные релизы и события, расположенные по годам.</p>
+                <p>Известные релизы и события, расположенные по годам. <button type="button" class="signal-fragment" data-signal-id="sig-02" title="Скрытый сигнал" aria-label="Собрать фрагмент сигнала 2">✦</button></p>
             </div>
 
             <div class="timeline">
 
-                <div class="timeline-line"></div>
+                <div class="timeline-line"><span class="timeline-pulse" aria-hidden="true"></span></div>
 
                 <article class="timeline-item reveal">
                     <div class="timeline-year">2022</div>
@@ -379,9 +388,7 @@
             </div>
 
         </section>
-
-
-        <!-- DISCOGRAPHY -->
+                <!-- DISCOGRAPHY -->
         <section class="section discography-section" id="discography">
 
             <div class="section-top reveal">
@@ -430,10 +437,9 @@
 
             </div>
 
-
             <div class="release-grid">
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="рисунки" data-release-year="2026" data-release-type="SINGLE" data-release-cover="images/cover1.png" data-release-note="Сингл NYAN.MP3 2026 года, упоминаемый в хронологии проекта.">
                     <div class="release-image">
                         <img src="images/cover1.png" alt="рисунки">
                         <span class="release-year">2026</span>
@@ -444,7 +450,7 @@
                     </div>
                 </article>
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="Этою весной" data-release-year="2026" data-release-type="SINGLE" data-release-cover="images/cover2.png" data-release-note="Весенний релиз NYAN.MP3 2026 года.">
                     <div class="release-image">
                         <img src="images/cover2.png" alt="Этою весной">
                         <span class="release-year">2026</span>
@@ -455,7 +461,7 @@
                     </div>
                 </article>
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="Takoyaki" data-release-year="2025" data-release-type="SINGLE" data-release-cover="images/cover4.png" data-release-note="Сингл NYAN.MP3 2025 года, вышедший в период эры nyan.pop.">
                     <div class="release-image">
                         <img src="images/cover4.png" alt="Takoyaki">
                         <span class="release-year">2025</span>
@@ -466,9 +472,9 @@
                     </div>
                 </article>
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="У батарей" data-release-year="2024" data-release-type="SINGLE" data-release-cover="images/cover5.png" data-release-note="Один из заметных синглов 2024 года; позже получил версию Remake.">
                     <div class="release-image">
-                        <img src="images/cover1.png" alt="У батарей">
+                        <img src="images/cover5.png" alt="У батарей">
                         <span class="release-year">2024</span>
                     </div>
                     <div class="release-card-info">
@@ -477,9 +483,9 @@
                     </div>
                 </article>
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="Хватит мне звонить" data-release-year="2024" data-release-type="SINGLE" data-release-cover="images/cover6.png" data-release-note="Сингл NYAN.MP3, вышедший в 2024 году.">
                     <div class="release-image">
-                        <img src="images/cover2.png" alt="Хватит мне звонить">
+                        <img src="images/cover6.png" alt="Хватит мне звонить">
                         <span class="release-year">2024</span>
                     </div>
                     <div class="release-card-info">
@@ -488,9 +494,9 @@
                     </div>
                 </article>
 
-                <article class="release-card reveal">
+                <article class="release-card reveal" tabindex="0" role="button" data-release-title="Кот без хвоста" data-release-year="2023" data-release-type="SINGLE" data-release-cover="images/cover7.png" data-release-note="Ранний сингл из каталога NYAN.MP3 2023 года.">
                     <div class="release-image">
-                        <img src="images/cover4.png" alt="Кот без хвоста">
+                        <img src="images/cover7.png" alt="Кот без хвоста">
                         <span class="release-year">2023</span>
                     </div>
                     <div class="release-card-info">
@@ -509,7 +515,6 @@
 
         </section>
 
-
         <!-- VISUAL WORLD -->
         <section class="section visual-section" id="visuals">
 
@@ -521,9 +526,7 @@
             <div class="section-heading reveal">
                 <span class="eyebrow">BEYOND THE MUSIC</span>
                 <h2>ВИЗУАЛЬНАЯ <span>ВСЕЛЕННАЯ</span></h2>
-                <p>
-                    Обложки, изображения и визуальные материалы.
-                </p>
+                <p>Обложки, изображения и визуальные материалы.</p>
             </div>
 
             <div class="visual-grid">
@@ -545,29 +548,64 @@
 
             </div>
 
-
             <div class="nyan-art-gallery">
                 <div class="nyan-art-heading reveal">
                     <span class="eyebrow">COLLECTED VISUALS / 09 FILES</span>
                     <h3>АРТЫ <span>NYAN.MP3</span></h3>
                     <p>Девять визуальных работ из коллекции. Нажми на изображение, чтобы рассмотреть его крупнее.</p>
                 </div>
+
                 <div class="nyan-art-grid">
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-01.png"><img src="images/nyan-art-01.png" alt="NYAN.MP3 — белый котёнок на бумажном самолёте среди облаков" loading="lazy"><span><b>01</b> CLOUD FLIGHT</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-02.png"><img src="images/nyan-art-02.png" alt="NYAN.MP3 — котёнок среди весенних цветов" loading="lazy"><span><b>02</b> SPRING MEMORY</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-03.webp"><img src="images/nyan-art-03.webp" alt="NYAN.MP3 — неоновый котёнок в фиолетовом пространстве" loading="lazy"><span><b>03</b> NEON CAT</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-04.png"><img src="images/nyan-art-04.png" alt="NYAN.MP3 — зимняя сцена с котёнком" loading="lazy"><span><b>04</b> WINTER SCENE</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-05.png"><img src="images/nyan-art-05.png" alt="NYAN.MP3 — стеклянная фигурка котёнка и упаковка" loading="lazy"><span><b>05</b> GLASS OBJECT</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-06.png"><img src="images/nyan-art-06.png" alt="NYAN.MP3 — белый котёнок в голубом цифровом пространстве" loading="lazy"><span><b>06</b> DIGITAL FRIEND</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-07.png"><img src="images/nyan-art-07.png" alt="NYAN.MP3 — радужный хромированный котёнок" loading="lazy"><span><b>07</b> CHROME UNIVERSE</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-08.png"><img src="images/nyan-art-08.png" alt="NYAN.MP3 — белый котёнок с голубым символом рядом с ретро-телефоном" loading="lazy"><span><b>08</b> CALL ME NYAN</span></button>
-                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-09.png"><img src="images/nyan-art-09.png" alt="NYAN.MP3 — скетчи персонажа и концепт-арты" loading="lazy"><span><b>09</b> SKETCHBOOK</span></button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-01.png">
+                        <img src="images/nyan-art-01.png" alt="NYAN.MP3 — белый котёнок на бумажном самолёте среди облаков" loading="lazy">
+                        <span><b>01</b> CLOUD FLIGHT</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-02.png">
+                        <img src="images/nyan-art-02.png" alt="NYAN.MP3 — котёнок среди весенних цветов" loading="lazy">
+                        <span><b>02</b> SPRING MEMORY</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-03.webp">
+                        <img src="images/nyan-art-03.webp" alt="NYAN.MP3 — неоновый котёнок в фиолетовом пространстве" loading="lazy">
+                        <span><b>03</b> NEON CAT</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-04.png">
+                        <img src="images/nyan-art-04.png" alt="NYAN.MP3 — зимняя сцена с котёнком" loading="lazy">
+                        <span><b>04</b> WINTER SCENE</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-05.png">
+                        <img src="images/nyan-art-05.png" alt="NYAN.MP3 — стеклянная фигурка котёнка и упаковка" loading="lazy">
+                        <span><b>05</b> GLASS OBJECT</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-06.png">
+                        <img src="images/nyan-art-06.png" alt="NYAN.MP3 — белый котёнок в голубом цифровом пространстве" loading="lazy">
+                        <span><b>06</b> DIGITAL FRIEND</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-07.png">
+                        <img src="images/nyan-art-07.png" alt="NYAN.MP3 — радужный хромированный котёнок" loading="lazy">
+                        <span><b>07</b> CHROME UNIVERSE</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-08.png">
+                        <img src="images/nyan-art-08.png" alt="NYAN.MP3 — белый котёнок с голубым символом рядом с ретро-телефоном" loading="lazy">
+                        <span><b>08</b> CALL ME NYAN</span>
+                    </button>
+
+                    <button class="nyan-art-card reveal" type="button" data-archive-image="images/nyan-art-09.png">
+                        <img src="images/nyan-art-09.png" alt="NYAN.MP3 — скетчи персонажа и концепт-арты" loading="lazy">
+                        <span><b>09</b> SKETCHBOOK</span>
+                    </button>
+
                 </div>
             </div>
 
         </section>
-
-
 
         <!-- INTERESTING FACTS -->
         <section class="section facts-section" id="facts">
@@ -584,6 +622,7 @@
             </div>
 
             <div class="facts-grid">
+
                 <article class="fact-card reveal">
                     <span class="fact-card-number">01</span>
                     <span class="fact-card-icon">✦</span>
@@ -615,10 +654,10 @@
                     <p>У проекта есть собственные обложки и визуальные материалы, которые дополняют музыкальные релизы.</p>
                     <a href="#visuals">Открыть галерею ↗</a>
                 </article>
+
             </div>
 
         </section>
-
 
         <!-- QUOTES -->
         <section class="section quotes-section" id="quotes">
@@ -645,28 +684,34 @@
 
             <p class="quote-disclaimer reveal">
                 Другие высказывания пока не добавлены: мы не будем приписывать исполнителю
-                фразы без подтверждённой публикации или записи.
+                фразы без подтверждённой публикации или записи. <button type="button" class="signal-fragment" data-signal-id="sig-03" title="Скрытый сигнал" aria-label="Собрать фрагмент сигнала 3">✦</button>
             </p>
 
         </section>
 
-
         <!-- SECRET PORTAL -->
         <section class="section portal-section" id="portal">
+
             <div class="section-top reveal">
-                <span class="section-number">09 / UNKNOWN DIMENSION</span>
+                <span class="section-number">08 / UNKNOWN DIMENSION</span>
                 <span class="section-caption">A GATEWAY TO THE UNEXPECTED</span>
             </div>
+
             <div class="portal-panel reveal">
+
                 <div class="portal-copy">
                     <span class="eyebrow">ANOMALY DETECTED</span>
                     <h2>ОТКРОЙ <span>ПОРТАЛ</span></h2>
                     <p>За этой точкой начинается другая часть цифровой вселенной. Перейди к архиву или исследуй хронологию проекта.</p>
+
                     <div class="portal-actions">
-                        <button class="button button-primary" id="portal-open-archive" type="button">ОТКРЫТЬ АРХИВ <span>↗</span></button>
+                        <button class="button button-primary" id="portal-open-archive" type="button">
+                            ОТКРЫТЬ АРХИВ <span>↗</span>
+                        </button>
                         <a class="button button-ghost" href="#chronology">К ХРОНОЛОГИИ</a>
                     </div>
                 </div>
+
                 <button class="portal-visual" id="portal-activate" type="button" aria-label="Активировать портал">
                     <span class="portal-ring portal-ring-a"></span>
                     <span class="portal-ring portal-ring-b"></span>
@@ -675,23 +720,162 @@
                     <span class="portal-spark portal-spark-a"></span>
                     <span class="portal-spark portal-spark-b"></span>
                 </button>
+
             </div>
+        </section>
+                <!-- NYAN SPACE STATION / PHASE 01 -->
+        <section class="section space-station-section" id="space-station">
+
+            <div class="section-top reveal">
+                <span class="section-number">09 / SPACE STATION</span>
+                <span class="section-caption">CENTRAL HUB OF THE NYAN UNIVERSE</span>
+            </div>
+
+            <div class="station-heading reveal">
+                <div>
+                    <span class="eyebrow">WELCOME ABOARD / EXPLORER</span>
+                    <h2>NYAN <span>SPACE STATION</span></h2>
+                    <p>Главный навигационный узел цифровой вселенной. Выбирай модуль и отправляйся исследовать материалы NYAN.MP3.</p>
+                </div>
+
+                <div class="station-status">
+                    <span class="station-status-dot"></span>
+                    <span>STATION ONLINE</span>
+                    <small>LOCAL ACCESS / PUBLIC SECTOR</small>
+                </div>
+            </div>
+
+            <div class="station-shell reveal">
+
+                <div class="station-topline">
+                    <span><i></i> NYAN SYSTEMS / HUB-01</span>
+                    <span>SECURE CONNECTION <b>●</b></span>
+                </div>
+
+                <div class="station-scene">
+
+                    <div class="station-starfield"></div>
+                    <div class="station-scanline"></div>
+                    <div class="station-radar" aria-hidden="true"></div>
+
+                    <div class="station-orbit station-orbit-one"></div>
+                    <div class="station-orbit station-orbit-two"></div>
+                    <div class="station-orbit station-orbit-three"></div>
+
+                    <div class="station-core-wrap" aria-label="Центральное ядро станции">
+                        <div class="station-core-glow"></div>
+                        <div class="station-core">
+                            <img src="images/nyan.png" alt="Центральный образ NYAN.MP3" loading="lazy">
+                        </div>
+                        <span class="station-core-label">NYAN CORE <b>ACTIVE</b></span>
+                    </div>
+
+                    <span class="station-coordinate station-coordinate-a">SECTOR 01 / VISUAL</span>
+                    <span class="station-coordinate station-coordinate-b">COORD: NY-04-09</span>
+                    <span class="station-coordinate station-coordinate-c">SIGNAL: STABLE</span>
+
+                    <button class="station-node node-archive" type="button" data-station-action="archive">
+                        <span class="station-node-icon">▤</span>
+                        <span class="station-node-copy"><b>ARCHIVE</b><small>RECOVERED FILES</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <button class="station-node node-music" type="button" data-station-target="discography">
+                        <span class="station-node-icon">♫</span>
+                        <span class="station-node-copy"><b>MUSIC PLANETS</b><small>DISCOGRAPHY</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <button class="station-node node-gallery" type="button" data-station-target="visuals">
+                        <span class="station-node-icon">▧</span>
+                        <span class="station-node-copy"><b>ART GALLERY</b><small>VISUAL COLLECTION</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <button class="station-node node-history" type="button" data-station-target="history">
+                        <span class="station-node-icon">⌁</span>
+                        <span class="station-node-copy"><b>HISTORY CORE</b><small>PROJECT TIMELINE</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <button class="station-node node-lab" type="button" data-station-action="terminal">
+                        <span class="station-node-icon">⌘</span>
+                        <span class="station-node-copy"><b>SECRET LAB</b><small>ROOT TERMINAL</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <button class="station-node node-links" type="button" data-station-target="links">
+                        <span class="station-node-icon">◎</span>
+                        <span class="station-node-copy"><b>TRANSMISSION</b><small>OFFICIAL CHANNELS</small></span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                    <!-- NEW MODULE -->
+                    <button class="station-node node-files" type="button" data-station-action="encrypted">
+                        <span class="station-node-icon">⌁</span>
+                        <span class="station-node-copy">
+                            <b>ENCRYPTED FILES</b>
+                            <small>CLASSIFIED DATA</small>
+                        </span>
+                        <span class="station-node-arrow">↗</span>
+                    </button>
+
+                </div>
+
+                <div class="station-console">
+                    <div class="station-console-label">
+                        <span class="console-pulse"></span>
+                        <span>COMMAND DECK</span>
+                    </div>
+
+                    <p id="station-console-message" aria-live="polite">
+                        СИСТЕМА ГОТОВА. ВЫБЕРИ МОДУЛЬ ДЛЯ НАВИГАЦИИ.
+                    </p>
+
+                    <span class="station-console-code">SYS.HUB // 01.0</span>
+                </div>
+
+                <div class="nyan-id-bar" id="nyan-id-bar">
+                    <div class="nyan-id-identity">
+                        <span class="nyan-id-badge" id="nyan-id-rank">VISITOR</span>
+                        <div class="nyan-id-meta">
+                            <strong id="nyan-id-callsign">EXPLORER</strong>
+                            <small id="nyan-id-stats">0 / 8 ДОСТИЖЕНИЙ</small>
+                        </div>
+                    </div>
+
+                    <div class="nyan-id-progress-wrap">
+                        <div class="nyan-id-progress-track" aria-hidden="true">
+                            <span id="nyan-id-progress-fill"></span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="nyan-id-open-btn" id="open-nyan-id">
+                        NYAN ID <span>↗</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="station-footnote reveal">
+                <span>✦</span>
+                <p>Все модули ведут к существующим разделам сайта или открывают уже работающие секретные интерфейсы. Новые факты о проекте не добавляются без источников.</p>
+            </div>
+
         </section>
 
         <!-- OFFICIAL LINKS -->
         <section class="section links-section" id="links">
 
             <div class="section-top reveal">
-                <span class="section-number">08 / CONNECT</span>
+                <span class="section-number">10 / CONNECT</span>
                 <span class="section-caption">FIND THE ORIGINAL PROJECT</span>
             </div>
 
             <div class="section-heading reveal">
                 <span class="eyebrow">STAY CONNECTED</span>
                 <h2>НАЙДИ <span>NYAN.MP3</span></h2>
-                <p>
-                    Официальные площадки и страницы проекта.
-                </p>
+                <p>Официальные площадки и страницы проекта.</p>
             </div>
 
             <div class="links-grid">
@@ -729,7 +913,6 @@
 
     </main>
 
-
     <!-- FOOTER -->
     <footer class="footer">
 
@@ -747,79 +930,458 @@
         <div class="footer-bottom">
             <p>Неофициальный фан-сайт NYAN.MP3.</p>
             <p>Не связан с исполнителем напрямую.</p>
-            <span>© 2026 FAN PROJECT</span>
+            <span>© 2026 FAN PROJECT <button type="button" class="signal-fragment" data-signal-id="sig-04" title="Скрытый сигнал" aria-label="Собрать фрагмент сигнала 4">✦</button></span>
         </div>
 
     </footer>
 
-
-
     <!-- HIDDEN SECRET TERMINAL -->
-    <section class="secret-overlay terminal-overlay" id="secret-terminal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="terminal-title">
+    <section class="secret-overlay terminal-overlay"
+             id="secret-terminal"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="terminal-title">
+
         <div class="secret-window terminal-window">
+
             <div class="secret-window-bar">
                 <div class="terminal-lights"><i></i><i></i><i></i></div>
                 <span id="terminal-title">NYAN SYSTEM / ROOT ACCESS</span>
                 <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
             </div>
+
             <div class="terminal-content">
                 <div class="terminal-brand">NYAN<span>.MP3</span> <small>ARCHIVE TERMINAL v1.0</small></div>
+
                 <div class="terminal-output" id="terminal-output" aria-live="polite">
                     <p class="terminal-muted">Соединение установлено...</p>
                     <p>Добро пожаловать в скрытый терминал NYAN.MP3.</p>
                     <p>Введи <b>help</b>, чтобы увидеть список доступных команд.</p>
                 </div>
+
                 <form class="terminal-form" id="terminal-form">
                     <label for="terminal-input">visitor@nyan:~$</label>
-                    <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="введи команду..." aria-label="Команда терминала">
+                    <input id="terminal-input"
+                           type="text"
+                           autocomplete="off"
+                           spellcheck="false"
+                           placeholder="введи команду..."
+                           aria-label="Команда терминала">
                     <button type="submit" aria-label="Выполнить команду">↵</button>
                 </form>
-                <p class="terminal-hint">Подсказка: help · archive · portal · history · clear · exit</p>
+
+                <p class="terminal-hint">
+    Подсказка: help · status · scan · warp · theme · glitch · tracks · audio · clear (Tab — автодополнение, ↑↓ — история)
+                </p>
             </div>
+
         </div>
     </section>
 
     <!-- DIGITAL ARCHIVE -->
-    <section class="secret-overlay archive-overlay" id="digital-archive" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="archive-title">
+    <section class="secret-overlay archive-overlay"
+             id="digital-archive"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="archive-title">
+
         <div class="secret-window archive-window">
+
             <div class="secret-window-bar">
                 <div class="terminal-lights"><i></i><i></i><i></i></div>
                 <span>NYAN DATABASE / RECOVERED FILES</span>
                 <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
             </div>
+
             <div class="archive-content">
                 <span class="eyebrow">CLASSIFIED COLLECTION</span>
                 <h2 id="archive-title">ЦИФРОВОЙ <span>АРХИВ</span></h2>
                 <p class="archive-intro">Собранные визуальные материалы NYAN.MP3. Нажми на карточку, чтобы открыть изображение.</p>
+
                 <div class="archive-grid">
-                    <button class="archive-item" type="button" data-archive-image="images/cover1.png"><img src="images/cover1.png" alt="Архивная обложка 01"><span>FILE_001 / COVER</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/cover2.png"><img src="images/cover2.png" alt="Архивная обложка 02"><span>FILE_002 / COVER</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/cover3.png"><img src="images/cover3.png" alt="Архивная обложка 03"><span>FILE_003 / COVER</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/cover4.png"><img src="images/cover4.png" alt="Архивная обложка 04"><span>FILE_004 / COVER</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/photo2.png"><img src="images/photo2.png" alt="Архивное изображение 05"><span>FILE_005 / VISUAL</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/photo3.png"><img src="images/photo3.png" alt="Архивное изображение 06"><span>FILE_006 / VISUAL</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/photo4.png"><img src="images/photo4.png" alt="Архивное изображение 07"><span>FILE_007 / VISUAL</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan.png"><img src="images/nyan.png" alt="Главный образ NYAN.MP3"><span>FILE_008 / AVATAR</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-01.png"><img src="images/nyan-art-01.png" alt="Облака и бумажный самолёт"><span>FILE_009 / CLOUD FLIGHT</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-02.png"><img src="images/nyan-art-02.png" alt="Весенний арт"><span>FILE_010 / SPRING MEMORY</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-03.webp"><img src="images/nyan-art-03.webp" alt="Неоновый арт"><span>FILE_011 / NEON CAT</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-04.png"><img src="images/nyan-art-04.png" alt="Зимний арт"><span>FILE_012 / WINTER SCENE</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-05.png"><img src="images/nyan-art-05.png" alt="Стеклянный арт"><span>FILE_013 / GLASS OBJECT</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-06.png"><img src="images/nyan-art-06.png" alt="Цифровой арт"><span>FILE_014 / DIGITAL FRIEND</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-07.png"><img src="images/nyan-art-07.png" alt="Хромированный арт"><span>FILE_015 / CHROME UNIVERSE</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-08.png"><img src="images/nyan-art-08.png" alt="Котёнок и ретро-телефон"><span>FILE_016 / CALL ME NYAN</span></button>
-                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-09.png"><img src="images/nyan-art-09.png" alt="Наброски и концепт-арты"><span>FILE_017 / SKETCHBOOK</span></button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-01.png">
+                        <img src="images/thumbs/nyan-art-01.webp" alt="Облака и бумажный самолёт" loading="lazy" decoding="async">
+                        <span>FILE_001 / CLOUD FLIGHT</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-02.png">
+                        <img src="images/thumbs/nyan-art-02.webp" alt="Весенний арт" loading="lazy" decoding="async">
+                        <span>FILE_002 / SPRING MEMORY</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-03.webp">
+                        <img src="images/thumbs/nyan-art-03.webp" alt="Неоновый арт" loading="lazy" decoding="async">
+                        <span>FILE_003 / NEON CAT</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-04.png">
+                        <img src="images/thumbs/nyan-art-04.webp" alt="Зимний арт" loading="lazy" decoding="async">
+                        <span>FILE_004 / WINTER SCENE</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-05.png">
+                        <img src="images/thumbs/nyan-art-05.webp" alt="Стеклянный арт" loading="lazy" decoding="async">
+                        <span>FILE_005 / GLASS OBJECT</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-06.png">
+                        <img src="images/thumbs/nyan-art-06.webp" alt="Цифровой арт" loading="lazy" decoding="async">
+                        <span>FILE_006 / DIGITAL FRIEND</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-07.png">
+                        <img src="images/thumbs/nyan-art-07.webp" alt="Хромированный арт" loading="lazy" decoding="async">
+                        <span>FILE_007 / CHROME UNIVERSE</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-08.png">
+                        <img src="images/thumbs/nyan-art-08.webp" alt="Котёнок и ретро-телефон" loading="lazy" decoding="async">
+                        <span>FILE_008 / CALL ME NYAN</span>
+                    </button>
+
+                    <button class="archive-item" type="button" data-archive-image="images/nyan-art-09.png">
+                        <img src="images/thumbs/nyan-art-09.webp" alt="Наброски и концепт-арты" loading="lazy" decoding="async">
+                        <span>FILE_009 / SKETCHBOOK</span>
+                    </button>
+
                 </div>
-                <p class="archive-footnote">В архив добавлены девять новых работ. Для их отображения сохрани папку images рядом с index.html.</p>
+
+                <p class="archive-footnote">
+                    В архив добавлены девять новых работ. Для их отображения сохрани папку images рядом с index.html.
+                </p>
             </div>
         </div>
     </section>
 
+    <!-- ENCRYPTED FILES / PHASE 02 -->
+    <section class="secret-overlay encrypted-overlay"
+             id="encrypted-files"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="encrypted-title">
+
+        <div class="secret-window encrypted-window">
+
+            <div class="secret-window-bar">
+                <div class="terminal-lights"><i></i><i></i><i></i></div>
+                <span>NYAN DATABASE / ENCRYPTED FILES</span>
+                <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
+            </div>
+
+            <div class="encrypted-content">
+
+                <div class="encrypted-kicker">
+                    <span class="encrypted-live-dot"></span>
+                    RESTRICTED DATA / LOCAL PUZZLE SYSTEM
+                </div>
+
+                <h2 id="encrypted-title">
+                    ЗАШИФРОВАННЫЕ <span>ФАЙЛЫ</span>
+                </h2>
+
+                <p class="encrypted-intro">
+                    В архиве обнаружены три повреждённых сообщения.
+                    Расшифруй каждое из них, чтобы восстановить секретные данные станции.
+                </p>
+
+                <div class="encrypted-progress-head">
+                    <span>RECOVERY PROGRESS</span>
+                    <strong id="encrypted-progress-label">0 / 3 FILES RESTORED</strong>
+                </div>
+
+                <div class="encrypted-progress-track"
+                     id="encrypted-progress"
+                     role="progressbar"
+                     aria-valuemin="0"
+                     aria-valuemax="3"
+                     aria-valuenow="0">
+                    <span id="encrypted-progress-fill"></span>
+                </div>
+
+                <div class="encrypted-file-layout">
+
+                    <aside class="encrypted-file-list">
+
+                        <div class="encrypted-file-tab is-current" data-file-tab="0">
+                            <span>FILE_001</span>
+                            <b>UNKNOWN SIGNAL</b>
+                            <small>AWAITING DECRYPTION</small>
+                        </div>
+
+                        <div class="encrypted-file-tab" data-file-tab="1">
+                            <span>FILE_002</span>
+                            <b>LOST FORMAT</b>
+                            <small>LOCKED</small>
+                        </div>
+
+                        <div class="encrypted-file-tab" data-file-tab="2">
+                            <span>FILE_003</span>
+                            <b>FINAL COORDINATE</b>
+                            <small>LOCKED</small>
+                        </div>
+
+                    </aside>
+
+                    <div class="encrypted-puzzle-panel">
+
+                        <span class="encrypted-file-index" id="encrypted-file-index">
+                            FILE_001 / ENCRYPTION 01
+                        </span>
+
+                        <h3 id="encrypted-puzzle-title">НЕИЗВЕСТНЫЙ СИГНАЛ</h3>
+
+                        <p id="encrypted-puzzle-description"></p>
+
+                        <div class="encrypted-cipher-label">
+                            RECOVERED STRING
+                        </div>
+
+                        <div class="encrypted-cipher" id="encrypted-cipher">
+                            ALNA
+                        </div>
+
+                        <p class="encrypted-hint" id="encrypted-hint"></p>
+
+                        <form class="encrypted-answer-form" id="encrypted-answer-form">
+
+                            <label for="encrypted-answer">
+                                DECRYPTED MESSAGE
+                            </label>
+
+                            <div class="encrypted-input-row">
+
+                                <input id="encrypted-answer"
+                                       type="text"
+                                       autocomplete="off"
+                                       spellcheck="false"
+                                       placeholder="ВВЕДИ ОТВЕТ..."
+                                       required>
+
+                                <button type="submit" class="encrypted-submit">
+                                    РАСШИФРОВАТЬ ↗
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                        <p class="encrypted-feedback"
+                           id="encrypted-feedback"
+                           aria-live="polite">
+                            ОЖИДАНИЕ ВВОДА...
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="encrypted-complete" id="encrypted-complete" hidden>
+
+                    <span class="encrypted-complete-symbol">✦</span>
+
+                    <div>
+                        <span class="eyebrow">ACHIEVEMENT UNLOCKED</span>
+                        <h3>NYAN CRYPTOGRAPHER</h3>
+                        <p>
+                            Все три файла восстановлены.
+                            Секретные данные успешно синхронизированы
+                            с NYAN SPACE STATION.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="encrypted-footer">
+                    <span>LOCAL SAVE / YOUR PROGRESS IS STORED IN THIS BROWSER</span>
+                    <button type="button" id="encrypted-reset">СБРОСИТЬ ПРОГРЕСС</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NYAN ID / PHASE 03 -->
+    <section class="secret-overlay nyan-id-overlay"
+             id="nyan-id-modal"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="nyan-id-modal-title">
+
+        <div class="secret-window nyan-id-window">
+
+            <div class="secret-window-bar">
+                <div class="terminal-lights"><i></i><i></i><i></i></div>
+                <span>NYAN SYSTEM / EXPLORER PROFILE</span>
+                <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
+            </div>
+
+            <div class="nyan-id-content">
+
+                <div class="nyan-id-header">
+                    <div>
+                        <span class="eyebrow">PHASE 03 / EXPLORER IDENTITY</span>
+                        <h2 id="nyan-id-modal-title">ПРОФИЛЬ <span>NYAN ID</span></h2>
+                    </div>
+
+                    <div class="nyan-id-rank-card">
+                        <span>CURRENT RANK</span>
+                        <strong id="nyan-id-modal-rank">VISITOR</strong>
+                    </div>
+                </div>
+
+                <form class="nyan-id-form" id="nyan-id-form">
+                    <label for="nyan-callsign-input">CALLSIGN / ПОЗЫВНОЙ ИССЛЕДОВАТЕЛЯ</label>
+                    <div class="nyan-id-input-row">
+                        <input id="nyan-callsign-input"
+                               type="text"
+                               maxlength="16"
+                               autocomplete="off"
+                               spellcheck="false"
+                               placeholder="ВВЕДИ ПОЗЫВНОЙ...">
+                        <button type="submit">СОХРАНИТЬ</button>
+                    </div>
+                </form>
+
+                <div class="nyan-id-overview">
+                    <div class="nyan-id-overview-head">
+                        <span>UNIVERSE DISCOVERY PROGRESS</span>
+                        <strong id="nyan-id-modal-count">0 / 8 UNLOCKED</strong>
+                    </div>
+                    <div class="nyan-id-modal-track">
+                        <span id="nyan-id-modal-fill"></span>
+                    </div>
+                </div>
+
+                <div class="nyan-theme-box">
+                    <div class="nyan-theme-head">
+                        <span>INTERFACE THEME / НАГРАДА РАНГА</span>
+                        <small id="nyan-theme-status">CYBER VIOLET</small>
+                    </div>
+                    <div class="nyan-theme-buttons" id="nyan-theme-buttons">
+                        <button type="button" class="nyan-theme-btn is-active" data-theme-choice="violet">CYBER VIOLET</button>
+                        <button type="button" class="nyan-theme-btn" data-theme-choice="mint" data-min-rank="2">MINT MATRIX <small>(2+ АЧИВКИ)</small></button>
+                        <button type="button" class="nyan-theme-btn" data-theme-choice="amber" data-min-rank="7">SOLAR AMBER <small>(ROOT 7+)</small></button>
+                    </div>
+                </div>
+
+                <div class="achievements-grid" id="achievements-grid"></div>
+
+                <div class="nyan-id-footer">
+                    <span>LOCAL PROFILE / SAVED IN THIS BROWSER</span>
+                    <div class="nyan-id-footer-actions">
+                        <button type="button" class="nyan-export-btn" id="nyan-id-export">СКАЧАТЬ БЕЙДЖ (.PNG)</button>
+                        <button type="button" id="nyan-id-reset">СБРОСИТЬ ПРОФИЛЬ</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMPASS -->
+    <nav class="section-compass" id="section-compass" aria-label="Навигация по разделам">
+        <a href="#about" data-compass-label="01 ABOUT"></a>
+        <a href="#history" data-compass-label="02 HISTORY"></a>
+        <a href="#chronology" data-compass-label="03 CHRONOLOGY"></a>
+        <a href="#discography" data-compass-label="04 MUSIC"></a>
+        <a href="#visuals" data-compass-label="05 GALLERY"></a>
+        <a href="#facts" data-compass-label="06 FACTS"></a>
+        <a href="#quotes" data-compass-label="07 QUOTES"></a>
+        <a href="#portal" data-compass-label="08 PORTAL"></a>
+        <a href="#space-station" data-compass-label="09 STATION"></a>
+        <a href="#links" data-compass-label="10 CONNECT"></a>
+    </nav>
+
+    <!-- RELEASE PLANET MODAL / PHASE 07 -->
+    <section class="secret-overlay release-overlay"
+             id="release-modal"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="release-modal-title">
+
+        <div class="secret-window release-window">
+
+            <div class="secret-window-bar">
+                <div class="terminal-lights"><i></i><i></i><i></i></div>
+                <span id="release-modal-sector">MUSIC PLANET // SECTOR DATA</span>
+                <button class="secret-close" type="button" data-close-secret aria-label="Закрыть">×</button>
+            </div>
+
+            <div class="release-modal-body">
+                <div class="release-modal-cover">
+                    <img id="release-modal-img" src="" alt="">
+                </div>
+
+                <div class="release-modal-info">
+                    <span class="eyebrow" id="release-modal-meta">SINGLE · 2026</span>
+                    <h2 id="release-modal-title">TITLE</h2>
+                    <p id="release-modal-note"></p>
+
+                    <div class="release-modal-actions">
+                        <a href="https://www.youtube.com/@nyan.mp3" target="_blank" rel="noopener noreferrer" class="button button-primary">
+                            YOUTUBE КАНАЛ <span>↗</span>
+                        </a>
+                        <button type="button" class="button button-ghost" id="ambient-synth-btn" aria-pressed="false">
+                            AMBIENT SYNTH: OFF
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <!-- IMAGE VIEWER -->
-    <div class="archive-lightbox" id="archive-lightbox" aria-hidden="true">
+    <div class="archive-lightbox" id="archive-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+        <button type="button" class="lightbox-scan-btn" id="lightbox-scan-btn" aria-pressed="false">
+            ⌖ SCAN OBJECT
+        </button>
         <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть изображение">×</button>
-        <img id="lightbox-image" src="" alt="Увеличенное изображение из цифрового архива">
+
+        <div class="lightbox-stage" id="lightbox-stage">
+            <img id="lightbox-image" src="" alt="Увеличенное изображение из цифрового архива">
+            <div class="scanner-grid" aria-hidden="true"></div>
+            <div class="scanner-hud" id="scanner-hud" aria-live="polite">
+                <div class="scanner-hud-row">
+                    <span>FILE</span>
+                    <strong id="scan-file-name">—</strong>
+                </div>
+                <div class="scanner-hud-row">
+                    <span>FORMAT</span>
+                    <strong id="scan-file-format">—</strong>
+                </div>
+                <div class="scanner-hud-row">
+                    <span>RESOLUTION</span>
+                    <strong id="scan-file-res">—</strong>
+                </div>
+                <div class="scanner-hud-row">
+                    <span>SECTOR</span>
+                    <strong id="scan-file-sector">—</strong>
+                </div>
+                <div class="scanner-palette" id="scan-palette"></div>
+            </div>
+        </div>
     </div>
+
+    <!-- NYAN SYNTH RADIO & BACK TO TOP / PHASE 10 -->
+    <aside class="synth-radio" id="synth-radio" aria-label="Синтезаторное радио NYAN">
+        <button type="button" class="radio-play-btn" id="radio-play-btn" aria-label="Включить или выключить радио" aria-pressed="false">▶</button>
+        <div class="radio-meta">
+            <small>NYAN SYNTH RADIO</small>
+            <strong id="radio-station-name">ORBITAL CHILL</strong>
+        </div>
+        <div class="radio-eq" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <button type="button" class="radio-next-btn" id="radio-next-btn" aria-label="Следующая волна">⏭</button>
+    </aside>
+
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Наверх">↑</button>
 
     <script src="script.js"></script>
 
